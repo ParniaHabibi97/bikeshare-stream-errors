@@ -1,0 +1,169 @@
+system,file,rows,out_of_order_raw,daytime_zero_hours,missing_station_id,missing_coords,disguised_missing,neg_or_zero_duration,out_of_bounds_coords,out_of_period_timestamp,impossible_speed_45kmh,duration_mismatch,duplicate_id,duplicate_tuple,very_short_under_60s,long_over_2h,long_over_24h
+baywheels,202501-baywheels-tripdata.parquet,282929,141285,1,20667,90,0,0,0,56,109,0,0,0,2172,538,90
+baywheels,202502-baywheels-tripdata.parquet,246807,124004,11,17090,72,3,0,0,41,108,0,0,0,1840,442,72
+baywheels,202503-baywheels-tripdata.parquet,325022,163180,4,23095,94,0,0,0,36,129,0,0,0,2718,709,91
+baywheels,202504-baywheels-tripdata.parquet,349133,174514,0,28773,110,0,0,0,15,176,0,0,0,3055,870,112
+baywheels,202505-baywheels-tripdata.parquet,381748,190452,9,32042,152,0,0,0,27,197,0,0,0,3597,957,150
+baywheels,202506-baywheels-tripdata.parquet,378745,189347,8,33218,167,0,0,0,43,151,0,0,0,3592,959,164
+baywheels,202507-baywheels-tripdata.parquet,388168,194671,6,31364,164,0,0,0,26,170,0,0,0,3481,1034,163
+baywheels,202508-baywheels-tripdata.parquet,429922,215220,10,35111,195,0,0,0,34,210,0,0,0,3604,1595,191
+baywheels,202509-baywheels-tripdata.parquet,458240,229813,7,31341,161,0,0,1,33,181,0,0,0,2929,1554,167
+baywheels,202510-baywheels-tripdata.parquet,485116,242248,3,37146,174,0,0,0,31,178,0,0,0,3683,1646,172
+baywheels,202511-baywheels-tripdata.parquet,384928,192619,6,51114,253,0,41,0,128,209,0,0,0,6538,1497,253
+baywheels,202512-baywheels-tripdata.parquet,286680,143499,7,44817,144,0,0,0,20,143,0,0,0,4880,801,142
+baywheels,202601-baywheels-tripdata.parquet,371134,184865,11,65366,137,0,0,1,25,236,0,0,0,6746,1003,138
+baywheels,202602-baywheels-tripdata.parquet,370839,185769,6,71702,168,0,0,0,47,255,0,0,0,6851,1121,169
+baywheels,202603-baywheels-tripdata.parquet,526277,261695,6,102767,188,0,0,0,71,396,0,0,0,10065,1504,191
+baywheels,202604-baywheels-tripdata.parquet,486327,243463,0,105442,153,0,0,0,0,284,0,0,0,8496,1125,150
+baywheels,202605-baywheels-tripdata.parquet,532967,266229,7,128671,160,0,0,18,35,357,0,0,0,9695,1175,157
+baywheels,202606-baywheels-tripdata.parquet,560299,280335,8,140183,207,0,0,0,31,339,0,0,0,10528,1308,205
+baywheels,202607-baywheels-tripdata.parquet,585287,292854,7,146705,279,0,0,0,36,410,0,0,0,11563,1794,275
+baywheels,202608-baywheels-tripdata.parquet,591798,295523,2,142026,558,0,0,1,78,358,0,0,0,10524,1243,30
+baywheels,202609-lyftbikes-tripdata.parquet,607780,301962,1,150825,559,0,0,0,25,338,0,0,0,10903,1175,0
+baywheels,202610-baywheels-tripdata.parquet,677900,340264,0,177828,649,0,0,0,0,408,0,0,0,11975,1362,0
+baywheels,202611-baywheels-tripdata.parquet,469832,236239,0,120944,400,0,104,0,0,283,0,0,0,7767,869,0
+bergen,01 2025.parquet,11193,0,26,0,0,0,0,0,0,2,0,0,0,0,9,0
+bergen,01 2026.parquet,10209,0,10,0,0,0,0,0,0,4,0,0,0,14,11,0
+bergen,02 2025.parquet,14890,0,0,0,0,0,0,0,0,1,0,0,0,0,13,0
+bergen,02 2026.parquet,11837,0,0,0,0,0,0,0,0,5,0,0,0,19,14,0
+bergen,03 2025.parquet,23090,0,0,0,0,0,0,0,0,10,0,0,0,0,20,0
+bergen,03 2026.parquet,15356,0,0,0,0,0,0,0,0,11,0,0,0,30,30,0
+bergen,04 2025.parquet,32465,0,0,0,0,0,0,0,0,11,0,0,0,0,70,0
+bergen,04 2026.parquet,25571,0,0,0,0,0,0,0,0,25,0,0,0,45,61,0
+bergen,05 2025.parquet,39222,0,5,0,0,0,0,0,0,13,0,0,0,0,96,0
+bergen,05 2026.parquet,26011,0,5,0,0,0,0,0,1,45,0,0,0,52,75,0
+bergen,06 2025.parquet,31457,0,0,0,0,0,0,0,0,17,0,0,0,0,66,0
+bergen,06 2026.parquet,25541,0,0,0,0,0,0,0,0,44,0,0,0,53,97,0
+bergen,07 2025.parquet,28903,0,0,0,0,0,0,0,0,8,0,0,0,0,152,0
+bergen,07 2026.parquet,20473,0,0,0,0,0,0,0,1,43,0,0,0,36,138,0
+bergen,08 2025.parquet,33846,0,0,0,0,0,0,0,0,13,0,0,0,0,108,0
+bergen,08 2026.parquet,26258,0,0,0,0,0,0,0,0,75,0,0,0,73,121,0
+bergen,09 2025.parquet,31713,0,0,0,0,0,0,0,0,18,0,0,0,0,51,0
+bergen,09 2026.parquet,23301,0,0,0,0,0,0,0,0,95,0,0,0,103,54,0
+bergen,10 2025.parquet,24380,0,0,0,0,0,0,0,0,15,0,0,0,0,25,0
+bergen,10 2026.parquet,19864,0,0,0,0,0,0,0,0,76,0,0,0,71,41,0
+bergen,11 2025.parquet,17274,0,0,0,0,0,0,0,0,3,0,0,0,0,15,0
+bergen,11 2026.parquet,359,0,24,0,0,0,0,0,0,1,0,0,0,2,1,0
+bergen,12 2025.parquet,11663,0,3,0,0,0,0,0,0,6,0,0,0,13,9,0
+bluebikes,202501-bluebikes-tripdata.parquet,162316,80484,0,390,83,0,0,0,33,0,0,0,0,0,506,86
+bluebikes,202502-bluebikes-tripdata.parquet,166022,82934,2,280,67,0,0,0,19,0,0,0,0,0,496,73
+bluebikes,202503-bluebikes-tripdata.parquet,272088,135464,6,483,143,0,0,0,35,0,0,0,0,0,1176,151
+bluebikes,202504-bluebikes-tripdata.parquet,373940,186754,0,683,218,0,0,0,10,0,0,0,0,0,1905,219
+bluebikes,202505-bluebikes-tripdata.parquet,429840,214994,7,763,294,0,0,1,42,2,0,0,0,0,2461,309
+bluebikes,202506-bluebikes-tripdata.parquet,488202,244007,7,1056,351,0,0,0,59,1,0,0,0,0,2981,362
+bluebikes,202507-bluebikes-tripdata.parquet,539711,270748,1,1339,439,0,0,0,86,1,0,0,0,0,3659,442
+bluebikes,202508-bluebikes-tripdata.parquet,549014,274046,9,1179,328,0,0,1,24,1,0,0,0,0,3443,327
+bluebikes,202509-bluebikes-tripdata.parquet,586979,293157,3,1048,369,0,0,0,109,1,0,0,0,0,2763,377
+bluebikes,202510-bluebikes-tripdata.parquet,513531,256445,4,910,244,0,0,0,57,1,0,0,0,0,2321,239
+bluebikes,202511-bluebikes-tripdata.parquet,344841,172066,4,713,229,0,51,0,120,1,0,0,0,1,1284,221
+bluebikes,202512-bluebikes-tripdata.parquet,187816,93982,5,431,106,0,0,0,17,0,0,0,0,0,563,107
+bluebikes,202601-bluebikes-tripdata.parquet,152074,76025,7,647,145,0,0,0,30,0,0,0,0,0,680,155
+bluebikes,202602-bluebikes-tripdata.parquet,136508,68166,16,404,87,0,0,0,37,4,0,0,0,0,449,90
+bluebikes,202603-bluebikes-tripdata.parquet,253780,126930,10,602,178,0,0,0,35,0,0,0,0,0,964,194
+bluebikes,202604-bluebikes-tripdata.parquet,368431,184162,0,822,247,0,0,0,0,0,0,0,0,0,1734,268
+bluebikes,202605-bluebikes-tripdata.parquet,432675,216266,11,918,286,0,0,2,81,0,0,0,0,0,1951,290
+bluebikes,202606-bluebikes-tripdata.parquet,515776,257564,5,1080,353,0,0,0,43,2,0,0,0,0,2785,354
+bluebikes,202607-bluebikes-tripdata.parquet,530297,263895,5,1165,409,0,0,0,87,1,0,0,0,0,2980,413
+bluebikes,202608-bluebikes-tripdata.parquet,582663,291085,6,1641,409,0,0,0,162,0,0,0,0,0,2959,409
+bluebikes,202609-bluebikes-tripdata.parquet,555205,277656,8,1567,327,0,0,0,84,0,0,0,0,0,2295,332
+bluebikes,202610-bluebikes-tripdata.parquet,571583,285612,0,1656,266,0,0,1,0,0,0,0,0,0,2270,250
+bluebikes,202611-bluebikes-tripdata.parquet,420974,209786,0,1307,157,0,124,0,0,2,0,0,0,0,1270,154
+capitalbikeshare,202501-capitalbikeshare-tripdata.parquet,285731,143319,1,118958,183,0,0,1,36,480,0,0,0,5899,699,190
+capitalbikeshare,202502-capitalbikeshare-tripdata.parquet,368813,184598,12,143884,126,0,0,0,28,723,0,0,0,8892,768,137
+capitalbikeshare,202503-capitalbikeshare-tripdata.parquet,626757,312707,7,224302,323,0,0,2,99,1124,0,0,0,16006,3362,357
+capitalbikeshare,202504-capitalbikeshare-tripdata.parquet,664199,332328,0,239863,402,0,0,1,12,1167,0,0,0,15977,3723,431
+capitalbikeshare,202505-capitalbikeshare-tripdata.parquet,691727,345820,2,268401,557,0,0,3,122,1370,0,0,0,17443,4381,585
+capitalbikeshare,202506-capitalbikeshare-tripdata.parquet,691620,346542,1,264030,622,0,0,1,188,1428,0,0,0,17237,4226,647
+capitalbikeshare,202507-capitalbikeshare-tripdata.parquet,705343,352857,3,268153,714,0,0,2,85,1257,0,0,0,18295,4414,728
+capitalbikeshare,202508-capitalbikeshare-tripdata.parquet,638988,318939,3,143756,466,0,0,1,91,838,0,0,0,11621,3503,482
+capitalbikeshare,202509-capitalbikeshare-tripdata.parquet,625035,311891,1,140448,392,0,0,1,133,631,0,0,0,11577,2618,402
+capitalbikeshare,202510-capitalbikeshare-tripdata.parquet,624869,312480,6,136676,342,0,0,0,53,698,0,0,0,11363,2587,351
+capitalbikeshare,202511-capitalbikeshare-tripdata.parquet,446294,222754,4,101602,221,0,35,1,111,638,0,0,0,9009,1371,211
+capitalbikeshare,202512-capitalbikeshare-tripdata.parquet,293271,146302,10,72310,149,0,0,0,16,340,0,0,0,5987,692,154
+capitalbikeshare,202601-capitalbikeshare-tripdata.parquet,260348,127734,8,66744,208,0,0,0,48,291,0,0,0,5364,565,215
+capitalbikeshare,202602-capitalbikeshare-tripdata.parquet,236578,117786,8,65421,159,0,0,0,23,277,0,0,0,4962,566,163
+capitalbikeshare,202603-capitalbikeshare-tripdata.parquet,501941,248759,4,122892,339,0,0,0,106,855,0,0,0,13003,2078,336
+capitalbikeshare,202604-capitalbikeshare-tripdata.parquet,604565,302621,0,146824,398,0,0,1,0,1110,0,0,0,16885,2556,400
+capitalbikeshare,202605-capitalbikeshare-tripdata.parquet,592555,296122,8,142567,382,0,0,0,64,886,0,0,0,14907,2351,381
+capitalbikeshare,202606-capitalbikeshare-tripdata.parquet,655744,328628,4,154889,483,0,0,1,117,1137,0,0,0,18077,2698,505
+capitalbikeshare,202607-capitalbikeshare-tripdata.parquet,653671,326626,4,155463,441,0,0,1,69,984,0,0,0,16616,2659,448
+capitalbikeshare,202608-capitalbikeshare-tripdata.parquet,646082,323417,2,146131,372,0,0,1,163,895,0,0,0,14899,2191,376
+capitalbikeshare,202609-capitalbikeshare-tripdata.parquet,676808,338913,6,167675,416,0,0,2,50,1038,0,0,0,15419,2216,427
+capitalbikeshare,202610-capitalbikeshare-tripdata.parquet,677607,337133,0,174083,311,0,0,1,0,869,0,0,0,12715,1985,304
+capitalbikeshare,202611-capitalbikeshare-tripdata.parquet,515109,257109,0,125020,219,0,131,0,0,475,0,0,0,7987,1247,218
+citibike_jc,JC-202501-citibike-tripdata.parquet,50611,25411,0,132,19,0,0,0,2,0,0,0,0,0,56,21
+citibike_jc,JC-202502-citibike-tripdata.parquet,45255,22653,1,127,6,0,0,0,2,0,0,0,0,0,40,8
+citibike_jc,JC-202503-citibike-tripdata.parquet,73293,36696,0,166,11,0,0,0,4,0,0,0,0,0,131,13
+citibike_jc,JC-202504-citibike-tripdata.parquet,81553,40810,0,261,22,0,0,0,1,0,0,0,0,0,242,23
+citibike_jc,JC-202505-citibike-tripdata.parquet,93227,46422,9,351,28,0,0,0,5,0,0,0,0,0,331,29
+citibike_jc,JC-202506-citibike-tripdata.parquet,97124,48456,0,389,389,0,0,0,10,0,0,0,0,0,360,38
+citibike_jc,JC-202507-citibike-tripdata.parquet,107726,53893,4,338,335,0,0,0,14,0,0,0,0,0,337,49
+citibike_jc,JC-202508-citibike-tripdata.parquet,108441,54080,0,453,453,0,0,0,1,0,0,0,0,0,360,42
+citibike_jc,JC-202509-citibike-tripdata.parquet,116071,57884,8,487,487,0,0,0,16,0,0,0,0,0,337,38
+citibike_jc,JC-202510-citibike-tripdata.parquet,104205,51908,8,621,621,0,0,0,16,0,0,0,0,0,228,24
+citibike_jc,JC-202511-citibike-tripdata.parquet,76724,38217,5,469,469,0,7,0,18,0,0,0,0,0,160,22
+citibike_jc,JC-202512-citibike-tripdata.parquet,48474,24262,0,606,606,0,0,0,2,0,0,0,0,0,195,57
+citibike_jc,JC-202601-citibike-tripdata.parquet,40044,20015,14,825,825,0,0,0,13,0,0,0,0,0,242,95
+citibike_jc,JC-202602-citibike-tripdata.parquet,25809,12868,14,416,410,0,0,0,6,0,0,0,0,0,146,50
+citibike_jc,JC-202603-citibike-tripdata.parquet,62367,31325,4,433,431,0,0,0,5,0,0,0,0,0,228,41
+citibike_jc,JC-202604-citibike-tripdata.parquet,82272,41010,0,441,435,0,0,0,0,0,0,0,0,0,297,53
+citibike_jc,JC-202605-citibike-tripdata.parquet,95350,47703,0,355,355,0,0,0,18,0,0,0,0,0,291,48
+citibike_jc,JC-202606-citibike-tripdata.parquet,109897,54732,0,387,387,0,0,0,9,0,0,0,0,0,356,49
+citibike_jc,JC-202607-citibike-tripdata.parquet,109095,54483,0,330,329,0,0,0,10,0,0,0,0,0,274,44
+citibike_jc,JC-202608-citibike-tripdata.parquet,111227,55547,3,350,350,0,0,0,20,0,0,0,0,0,285,43
+citibike_jc,JC-202609-citibike-tripdata.csv (1).parquet,106628,53094,2,333,333,0,0,0,11,0,0,0,0,0,256,37
+citibike_jc,JC-202610-citibike-tripdata.parquet,111446,55541,0,394,392,0,0,0,0,0,0,0,0,0,248,33
+citibike_jc,JC-202611-citibike-tripdata.parquet,84676,42223,0,313,313,0,18,0,0,0,0,0,0,0,174,40
+divvy,202501-divvy-tripdata.parquet,138689,68915,1,37449,61,0,0,0,53,295,0,0,0,2846,504,69
+divvy,202502-divvy-tripdata.parquet,151880,76156,0,42311,57,0,0,0,15,219,0,0,0,2732,458,60
+divvy,202503-divvy-tripdata.parquet,298155,149938,5,88315,241,0,0,0,36,438,0,0,0,6566,1214,251
+divvy,202504-divvy-tripdata.parquet,371341,185677,0,112485,289,0,0,0,11,436,0,0,0,7886,1586,300
+divvy,202505-divvy-tripdata.parquet,502456,250940,8,161822,551,0,0,0,46,638,0,0,0,12362,2910,563
+divvy,202506-divvy-tripdata.parquet,678904,339575,2,232541,988,0,0,5,205,899,0,0,0,19622,4903,983
+divvy,202507-divvy-tripdata.parquet,763432,382268,5,269139,971,0,0,1,102,1092,0,0,0,23630,5386,978
+divvy,202508-divvy-tripdata.parquet,790177,393491,0,274644,693,0,0,0,128,1133,0,0,0,22938,5195,702
+divvy,202509-divvy-tripdata.parquet,714759,355709,4,246878,619,0,0,1,268,1025,0,0,0,18293,3712,618
+divvy,202510-divvy-tripdata.parquet,646039,323141,4,228162,586,0,0,1,71,811,0,0,0,17016,3334,599
+divvy,202511-divvy-tripdata.parquet,356628,177963,4,121618,357,0,29,2,128,467,0,0,0,9520,1642,337
+divvy,202512-divvy-tripdata.parquet,140534,70061,3,44376,122,0,0,0,12,249,0,0,0,3961,703,125
+divvy,202601-divvy-tripdata.parquet,137787,68933,7,40669,196,0,0,0,23,244,0,0,0,3846,849,191
+divvy,202602-divvy-tripdata.parquet,201450,101108,4,53828,129,0,0,0,18,210,0,0,0,4022,737,117
+divvy,202603-divvy-tripdata.parquet,317037,156714,8,95137,283,0,0,0,22,343,0,0,0,8286,1363,266
+divvy,202604-divvy-tripdata.parquet,448252,224295,0,145839,362,0,0,0,0,576,0,0,0,12420,1727,354
+divvy,202605-divvy-tripdata.parquet,653704,327373,7,217463,590,0,0,1,35,683,0,0,0,17769,3602,573
+divvy,202606-divvy-tripdata.parquet,762550,379354,2,252855,698,0,0,2,78,863,0,0,0,20516,4010,679
+divvy,202607-divvy-tripdata.parquet,869051,433127,2,303778,801,0,0,3,123,949,0,0,0,22315,4451,780
+divvy,202608-divvy-tripdata.parquet,868191,433120,0,306861,683,0,0,4,173,809,0,0,0,20911,3915,670
+divvy,202609-divvy-tripdata.parquet,770562,384250,6,263177,644,0,0,3,51,804,0,0,0,18610,3528,633
+divvy,202610-divvy-tripdata.parquet,768705,383719,0,258777,438,0,0,0,0,743,0,0,0,17467,2793,430
+divvy,202611-divvy-tripdata.parquet,448494,226851,0,135064,229,0,249,1,0,353,0,0,0,8909,1241,235
+indego,indego-trips-2025-q1.parquet,201588,0,0,0,3937,0,68,0,0,2,124,0,2553,0,1064,108
+indego,indego-trips-2025-q2.parquet,365760,0,0,0,6139,0,147,0,0,2,277,0,7947,0,2518,278
+indego,indego-trips-2025-q3.parquet,465464,0,0,0,6989,0,167,0,0,7,338,0,10704,0,2937,338
+indego,indego-trips-2025-q4.parquet,325361,0,0,0,5224,0,137,0,0,1,278,0,5161,0,1788,240
+indego,indego-trips-2026-q1.parquet,205908,0,0,0,4249,0,68,0,0,49,166,0,2357,0,992,142
+indego,indego-trips-2026-q2.parquet,483327,0,0,0,6981,0,185,0,0,2,381,0,12884,0,3070,381
+indego,indego-trips-2026-Q3.parquet,541511,0,0,0,7928,0,0,0,0,4,426,0,15,11966,3381,427
+oslo,01 2025.parquet,10355,0,0,0,0,0,0,0,0,0,0,0,0,0,10,0
+oslo,01 2026.parquet,9536,0,1,0,0,0,0,0,1,0,0,0,0,9,7,0
+oslo,02 2025.parquet,15486,0,0,0,0,0,0,0,0,0,0,0,0,0,12,0
+oslo,02 2026.parquet,9851,0,1,0,0,0,0,0,9,0,0,0,0,12,7,0
+oslo,03 2025.parquet,42990,0,0,0,0,0,0,0,0,0,0,0,0,0,60,0
+oslo,03 2026.parquet,30100,0,0,0,0,0,0,0,10,0,0,0,0,22,69,0
+oslo,04 2025.parquet,98165,0,0,0,0,0,0,0,0,0,0,0,0,0,323,0
+oslo,04 2026.parquet,88747,0,0,0,0,0,0,0,19,0,0,0,0,48,252,0
+oslo,05 2025.parquet,143534,0,11,0,0,0,0,0,0,1,0,0,0,0,479,0
+oslo,05 2026.parquet,129290,0,13,0,0,0,0,0,95,0,0,0,0,56,384,0
+oslo,06 2025.parquet,149077,0,0,0,0,0,0,0,0,0,0,0,0,0,584,0
+oslo,06 2026.parquet,178588,0,0,0,0,0,0,0,55,2,0,0,0,91,554,0
+oslo,07 2025.parquet,145568,0,0,0,0,0,0,0,0,0,0,0,1,0,829,0
+oslo,07 2026.parquet,175048,0,0,0,0,0,0,0,698,1,0,0,0,95,839,0
+oslo,08 2025.parquet,176415,0,0,0,0,0,0,0,0,0,0,0,0,0,728,0
+oslo,08 2026.parquet,187373,0,0,0,0,0,0,0,266,1,0,0,0,104,741,0
+oslo,09 2025.parquet,138416,0,0,0,0,0,0,0,0,0,0,0,0,0,295,0
+oslo,09 2026.parquet,157634,0,0,0,0,0,0,0,61,0,0,0,0,97,337,0
+oslo,10 2025.parquet,105957,0,0,0,0,0,0,0,0,0,0,0,0,0,159,0
+oslo,10 2026.parquet,114348,0,0,0,0,0,0,0,92,0,0,0,0,100,128,0
+oslo,11 2025.parquet,63624,0,0,0,0,0,0,0,0,0,0,0,0,0,51,0
+oslo,11 2026.parquet,57685,0,0,0,0,0,0,0,179,0,0,0,0,56,59,0
+oslo,12 2025.parquet,24317,0,0,0,0,0,0,0,8,0,0,0,0,9,25,0

@@ -1,0 +1,331 @@
+{
+  "system": "bluebikes",
+  "months_filter": [
+    "202507",
+    "202508",
+    "202509"
+  ],
+  "total_rows": 1675704,
+  "overall_error_rows": 15254,
+  "overall_error_rate": 0.009103,
+  "overall_hourly_probs": [
+    0.011472,
+    0.010358,
+    0.005441,
+    0.002098,
+    0.003868,
+    0.008195,
+    0.015012,
+    0.04058,
+    0.05946,
+    0.04589,
+    0.039924,
+    0.044841,
+    0.063852,
+    0.067195,
+    0.062607,
+    0.069621,
+    0.080372,
+    0.093549,
+    0.090927,
+    0.061558,
+    0.045234,
+    0.032254,
+    0.027075,
+    0.018618
+  ],
+  "errors": {
+    "impossible_speed_45kmh": {
+      "count": 3,
+      "rate": 2e-06,
+      "hourly_probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.333333,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.333333,
+        0.0,
+        0.0,
+        0.0,
+        0.333333
+      ],
+      "burst_stats": {
+        "burst_fraction": 0.0,
+        "median_gap_rows": 575312,
+        "mean_burst_len": 1.0
+      },
+      "observed_duration_sec_quantiles": {
+        "p10": 260.92,
+        "p25": 286.2,
+        "p50": 328.34,
+        "p75": 428.61,
+        "p90": 488.78
+      },
+      "empirical_duration_samples": [
+        528.89,
+        244.07,
+        328.34
+      ],
+      "co_occurs_with_very_short_rate": 0.0
+    },
+    "fd_station_name": {
+      "count": 14103,
+      "rate": 0.008416,
+      "hourly_probs": [
+        0.009502,
+        0.008438,
+        0.0039,
+        0.001702,
+        0.0039,
+        0.008438,
+        0.014961,
+        0.042048,
+        0.061618,
+        0.047366,
+        0.040204,
+        0.045239,
+        0.065234,
+        0.068922,
+        0.064171,
+        0.070269,
+        0.081047,
+        0.092888,
+        0.091115,
+        0.060554,
+        0.044742,
+        0.031128,
+        0.026165,
+        0.01645
+      ],
+      "burst_stats": {
+        "burst_fraction": 0.3843,
+        "median_gap_rows": 70,
+        "mean_burst_len": 2.35
+      },
+      "drifting_station_count": 2
+    },
+    "missing_coords": {
+      "count": 1136,
+      "rate": 0.000678,
+      "hourly_probs": [
+        0.035211,
+        0.033451,
+        0.024648,
+        0.007042,
+        0.003521,
+        0.005282,
+        0.015845,
+        0.022887,
+        0.03081,
+        0.028169,
+        0.036972,
+        0.039613,
+        0.046655,
+        0.045775,
+        0.044894,
+        0.060739,
+        0.074824,
+        0.100352,
+        0.088028,
+        0.073944,
+        0.051937,
+        0.046655,
+        0.037852,
+        0.044894
+      ],
+      "burst_stats": {
+        "burst_fraction": 0.0792,
+        "median_gap_rows": 827,
+        "mean_burst_len": 2.37
+      },
+      "co_occurs_with_classic_missing_station_rate": 1.0,
+      "co_occurs_with_25h_timeout_rate": 0.9745,
+      "median_duration_sec": 89994.1
+    },
+    "out_of_bounds_coords": {
+      "count": 1,
+      "rate": 1e-06,
+      "hourly_probs": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "burst_stats": {
+        "burst_fraction": 0.0,
+        "median_gap_rows": null,
+        "mean_burst_len": 1.0
+      }
+    },
+    "neg_or_zero_duration": {
+      "count": 0,
+      "rate": 0.0,
+      "hourly_probs": [
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667
+      ],
+      "burst_stats": {
+        "burst_fraction": 0.0,
+        "median_gap_rows": null,
+        "mean_burst_len": 1.0
+      }
+    },
+    "duplicate_tuple": {
+      "count": 0,
+      "rate": 0.0,
+      "hourly_probs": [
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667,
+        0.041667
+      ],
+      "burst_stats": {
+        "burst_fraction": 0.0,
+        "median_gap_rows": null,
+        "mean_burst_len": 1.0
+      }
+    },
+    "classic_missing_station": {
+      "count": 1154,
+      "rate": 0.000689,
+      "hourly_probs": [
+        0.035529,
+        0.033795,
+        0.024263,
+        0.006932,
+        0.003466,
+        0.005199,
+        0.015598,
+        0.02253,
+        0.032929,
+        0.02773,
+        0.036395,
+        0.039861,
+        0.045927,
+        0.045927,
+        0.044194,
+        0.061525,
+        0.073657,
+        0.101386,
+        0.090121,
+        0.073657,
+        0.051127,
+        0.045927,
+        0.038128,
+        0.044194
+      ],
+      "burst_stats": {
+        "burst_fraction": 0.0841,
+        "median_gap_rows": 822,
+        "mean_burst_len": 2.37
+      }
+    }
+  },
+  "co_occurrence": {
+    "fd_station_name__AND__missing_coords": {
+      "count": 7,
+      "p_k2_given_k1": 0.0005
+    },
+    "fd_station_name__AND__classic_missing_station": {
+      "count": 7,
+      "p_k2_given_k1": 0.0005
+    },
+    "fd_station_name__AND__long_over_2h": {
+      "count": 65,
+      "p_k2_given_k1": 0.0046
+    },
+    "missing_coords__AND__classic_missing_station": {
+      "count": 1136,
+      "p_k2_given_k1": 1.0
+    },
+    "missing_coords__AND__long_over_2h": {
+      "count": 1126,
+      "p_k2_given_k1": 0.9912
+    },
+    "out_of_bounds_coords__AND__long_over_2h": {
+      "count": 1,
+      "p_k2_given_k1": 1.0
+    },
+    "classic_missing_station__AND__long_over_2h": {
+      "count": 1144,
+      "p_k2_given_k1": 0.9913
+    }
+  }
+}

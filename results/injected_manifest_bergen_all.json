@@ -1,0 +1,61 @@
+[
+  {
+    "variant": "profile_1x",
+    "rows": 504335,
+    "total_error_rows": 10064,
+    "error_rate_pct": 1.9955,
+    "injected_counts": {
+      "impossible_speed_45kmh": 541,
+      "fd_station_name": 9533
+    },
+    "file": "data\\injected\\bergen\\bergen_all_profile_1x.parquet"
+  },
+  {
+    "variant": "uniform_1x",
+    "rows": 504335,
+    "total_error_rows": 10065,
+    "error_rate_pct": 1.9957,
+    "injected_counts": {
+      "impossible_speed_45kmh": 541,
+      "fd_station_name": 9533
+    },
+    "file": "data\\injected\\bergen\\bergen_all_uniform_1x.parquet"
+  },
+  {
+    "variant": "profile_2x",
+    "rows": 504335,
+    "total_error_rows": 20092,
+    "error_rate_pct": 3.9839,
+    "injected_counts": {
+      "impossible_speed_45kmh": 1081,
+      "fd_station_name": 19066
+    },
+    "file": "data\\injected\\bergen\\bergen_all_profile_2x.parquet"
+  },
+  {
+    "variant": "profile_burst",
+    "rows": 504335,
+    "total_error_rows": 10067,
+    "error_rate_pct": 1.9961,
+    "injected_counts": {
+      "impossible_speed_45kmh": 541,
+      "fd_station_name": 9533
+    },
+    "file": "data\\injected\\bergen\\bergen_all_profile_burst.parquet"
+  },
+  {
+    "variant": "profile_multi_error",
+    "rows": 504587,
+    "total_error_rows": 10756,
+    "error_rate_pct": 2.1316,
+    "injected_counts": {
+      "impossible_speed_45kmh": 541,
+      "fd_station_name": 9533,
+      "missing_coords": 303,
+      "neg_or_zero_duration": 101,
+      "out_of_bounds_coords": 50,
+      "duplicate_tuple": 252
+    },
+    "file": "data\\injected\\bergen\\bergen_all_profile_multi_error.parquet"
+  }
+]

@@ -1,0 +1,6 @@
+system,variant,kendall_tau_f1,p_value_f1,kendall_tau_flag_rate,p_value_flag_rate
+bergen,profile_1x,1.0,0.0167,0.8,0.0833
+bergen,uniform_1x,0.6,0.2333,0.8,0.0833
+bergen,profile_2x,1.0,0.0167,0.8,0.0833
+bergen,profile_burst,1.0,0.0167,0.8,0.0833
+bergen,profile_multi_error,0.4,0.4833,0.8,0.0833

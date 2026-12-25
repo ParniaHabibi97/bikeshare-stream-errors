@@ -1,0 +1,9 @@
+system,rows,out_of_order_raw,daytime_zero_hours,missing_station_id,missing_coords,disguised_missing,neg_or_zero_duration,out_of_bounds_coords,out_of_period_timestamp,impossible_speed_45kmh,duration_mismatch,duplicate_id,duplicate_tuple,very_short_under_60s,long_over_2h,long_over_24h,unique_stations,stations_with_multiple_names
+baywheels,10177878,5090050,120,1738237,5234,3,145,21,838,5625,0,0,0,147202,26281,3082,693,64
+bergen,504876,0,73,0,0,0,0,0,2,541,0,0,0,511,1277,0,112,1
+bluebikes,9134266,4562228,116,21084,5735,0,175,5,1170,17,0,0,0,1,43895,5822,641,27
+capitalbikeshare,12683655,6335385,94,3590092,8225,0,166,20,1614,19511,0,0,0,290140,53456,8448,901,25
+citibike_jc,1941515,969233,72,8977,8006,0,25,0,183,0,0,0,0,0,5574,897,619,3
+divvy,11798777,5892678,72,3933188,10588,0,278,24,1598,14279,0,0,0,302443,59763,10513,3747,137
+indego,2588919,0,0,0,41447,0,772,0,0,67,1990,0,41621,11966,15750,1914,0,0
+oslo,2252104,0,26,0,0,0,0,0,1493,5,0,0,1,699,6932,0,280,1

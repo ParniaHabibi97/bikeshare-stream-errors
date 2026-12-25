@@ -1,0 +1,36 @@
+# Python virtual environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Raw, extracted, cleaned, and injected datasets (too large for Git)
+data/
+*.parquet
+*.zip
+*.gz
+*.tar
+
+# Large cleaning change logs
+logs/
+*.log
+
+# Keep results/ CSVs, JSONs, and PNG figures, but ignore temporary audit/draft files
+*.tmp
+~$*.xlsx
+~$*.docx
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Environment secrets (if any are added later)
+.env
+.env.local

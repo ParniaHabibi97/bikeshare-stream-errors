@@ -1,0 +1,6 @@
+system,variant,focus_error,js_div_overall,js_dist_overall,js_div_focus,js_dist_focus,real_burst_overall,inj_burst_overall,real_burst_focus,inj_burst_focus,abs_burst_diff_focus
+bergen,profile_1x,impossible_speed_45kmh,0.007634,0.0874,0.003782,0.0615,0.6367,0.7546,0.0924,0.1442,0.0518
+bergen,uniform_1x,impossible_speed_45kmh,0.005184,0.072,0.017078,0.1307,0.6367,0.5612,0.0924,0.0536,0.0388
+bergen,profile_2x,impossible_speed_45kmh,0.005396,0.0735,0.003423,0.0585,0.6367,0.9093,0.0924,0.1748,0.0824
+bergen,profile_burst,impossible_speed_45kmh,0.007815,0.0884,0.00769,0.0877,0.6367,0.7596,0.0924,0.4621,0.3697
+bergen,profile_multi_error,impossible_speed_45kmh,0.010269,0.1013,0.012337,0.1111,0.6367,0.7551,0.0924,0.1442,0.0518

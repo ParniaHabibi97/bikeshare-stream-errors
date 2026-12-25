@@ -1,0 +1,6 @@
+variant,error_rows_no_fd,js_div_no_fd,kendall_tau_f1_no_fd,p_value_f1_no_fd
+profile_1x,541,0.003782,1.0,0.0167
+uniform_1x,541,0.017078,1.0,0.0167
+profile_2x,1081,0.003423,1.0,0.0167
+profile_burst,541,0.00769,1.0,0.0167
+profile_multi_error,1240,0.052806,0.4,0.4833

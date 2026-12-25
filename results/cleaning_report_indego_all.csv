@@ -1,0 +1,10 @@
+system,error_type,action,before_count,after_count,remaining_rate_r,cleanable_r_lt_5pct
+indego,missing_coords,repair_or_remove,41447,0,0.0,True
+indego,out_of_bounds_coords,repair_or_remove,0,0,0.0,True
+indego,neg_or_zero_duration,remove,772,0,0.0,True
+indego,impossible_speed_45kmh,remove,67,0,0.0,True
+indego,fd_station_name,repair,0,0,0.0,True
+indego,duplicate_tuple,remove,0,0,0.0,True
+indego,classic_missing_station,flag_only,0,0,0.0,True
+indego,very_short_under_60s,flag_only,11966,11956,0.9992,False
+indego,long_over_2h,flag_only,15750,14568,0.925,False

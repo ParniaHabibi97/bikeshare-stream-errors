@@ -1,0 +1,64 @@
+[
+  {
+    "variant": "profile_1x",
+    "rows": 2546638,
+    "total_error_rows": 41577,
+    "error_rate_pct": 1.6326,
+    "injected_counts": {
+      "impossible_speed_45kmh": 66,
+      "missing_coords": 40769,
+      "neg_or_zero_duration": 759
+    },
+    "file": "data\\injected\\indego\\indego_all_profile_1x.parquet"
+  },
+  {
+    "variant": "uniform_1x",
+    "rows": 2546638,
+    "total_error_rows": 41584,
+    "error_rate_pct": 1.6329,
+    "injected_counts": {
+      "impossible_speed_45kmh": 66,
+      "missing_coords": 40769,
+      "neg_or_zero_duration": 759
+    },
+    "file": "data\\injected\\indego\\indego_all_uniform_1x.parquet"
+  },
+  {
+    "variant": "profile_2x",
+    "rows": 2546638,
+    "total_error_rows": 83140,
+    "error_rate_pct": 3.2647,
+    "injected_counts": {
+      "impossible_speed_45kmh": 132,
+      "missing_coords": 81538,
+      "neg_or_zero_duration": 1518
+    },
+    "file": "data\\injected\\indego\\indego_all_profile_2x.parquet"
+  },
+  {
+    "variant": "profile_burst",
+    "rows": 2546638,
+    "total_error_rows": 41581,
+    "error_rate_pct": 1.6328,
+    "injected_counts": {
+      "impossible_speed_45kmh": 66,
+      "missing_coords": 40769,
+      "neg_or_zero_duration": 759
+    },
+    "file": "data\\injected\\indego\\indego_all_profile_burst.parquet"
+  },
+  {
+    "variant": "profile_multi_error",
+    "rows": 2547911,
+    "total_error_rows": 43108,
+    "error_rate_pct": 1.6919,
+    "injected_counts": {
+      "impossible_speed_45kmh": 66,
+      "missing_coords": 40769,
+      "neg_or_zero_duration": 759,
+      "out_of_bounds_coords": 255,
+      "duplicate_tuple": 1273
+    },
+    "file": "data\\injected\\indego\\indego_all_profile_multi_error.parquet"
+  }
+]

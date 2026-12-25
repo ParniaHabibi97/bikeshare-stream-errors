@@ -1,0 +1,6 @@
+system,variant,focus_error,js_div_overall,js_dist_overall,js_div_focus,js_dist_focus,real_burst_overall,inj_burst_overall,real_burst_focus,inj_burst_focus,abs_burst_diff_focus
+bluebikes,profile_1x,missing_coords,0.007467,0.0864,0.004606,0.0679,0.3921,0.523,0.0792,0.1242,0.045
+bluebikes,uniform_1x,missing_coords,0.002807,0.053,0.034429,0.1856,0.3921,0.3057,0.0792,0.0194,0.0598
+bluebikes,profile_2x,missing_coords,0.009188,0.0959,0.002567,0.0507,0.3921,0.6966,0.0792,0.1387,0.0595
+bluebikes,profile_burst,missing_coords,0.007829,0.0885,0.005767,0.0759,0.3921,0.538,0.0792,0.4634,0.3842
+bluebikes,profile_multi_error,missing_coords,0.005308,0.0729,0.003254,0.057,0.3921,0.5212,0.0792,0.1048,0.0256

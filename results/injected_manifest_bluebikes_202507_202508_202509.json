@@ -1,0 +1,69 @@
+[
+  {
+    "variant": "profile_1x",
+    "rows": 1674564,
+    "total_error_rows": 15226,
+    "error_rate_pct": 0.9093,
+    "injected_counts": {
+      "impossible_speed_45kmh": 3,
+      "fd_station_name": 14093,
+      "missing_coords": 1135,
+      "out_of_bounds_coords": 2
+    },
+    "file": "data\\injected\\bluebikes\\bluebikes_202507_202508_202509_profile_1x.parquet"
+  },
+  {
+    "variant": "uniform_1x",
+    "rows": 1674564,
+    "total_error_rows": 15227,
+    "error_rate_pct": 0.9093,
+    "injected_counts": {
+      "impossible_speed_45kmh": 3,
+      "fd_station_name": 14093,
+      "missing_coords": 1135,
+      "out_of_bounds_coords": 2
+    },
+    "file": "data\\injected\\bluebikes\\bluebikes_202507_202508_202509_uniform_1x.parquet"
+  },
+  {
+    "variant": "profile_2x",
+    "rows": 1674564,
+    "total_error_rows": 30429,
+    "error_rate_pct": 1.8171,
+    "injected_counts": {
+      "impossible_speed_45kmh": 7,
+      "fd_station_name": 28186,
+      "missing_coords": 2271,
+      "out_of_bounds_coords": 3
+    },
+    "file": "data\\injected\\bluebikes\\bluebikes_202507_202508_202509_profile_2x.parquet"
+  },
+  {
+    "variant": "profile_burst",
+    "rows": 1674564,
+    "total_error_rows": 15224,
+    "error_rate_pct": 0.9091,
+    "injected_counts": {
+      "impossible_speed_45kmh": 3,
+      "fd_station_name": 14093,
+      "missing_coords": 1135,
+      "out_of_bounds_coords": 2
+    },
+    "file": "data\\injected\\bluebikes\\bluebikes_202507_202508_202509_profile_burst.parquet"
+  },
+  {
+    "variant": "profile_multi_error",
+    "rows": 1675401,
+    "total_error_rows": 16392,
+    "error_rate_pct": 0.9784,
+    "injected_counts": {
+      "impossible_speed_45kmh": 3,
+      "fd_station_name": 14093,
+      "missing_coords": 1135,
+      "neg_or_zero_duration": 335,
+      "out_of_bounds_coords": 2,
+      "duplicate_tuple": 837
+    },
+    "file": "data\\injected\\bluebikes\\bluebikes_202507_202508_202509_profile_multi_error.parquet"
+  }
+]
