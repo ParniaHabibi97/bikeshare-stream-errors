@@ -1,0 +1,22 @@
+\begin{table}[htbp]
+\caption{Benchmark Precision, Recall, F1, and Mean Runtime across Bergen, Indego, and Bluebikes (stream\_extended).}
+\label{tab:tools_summary}
+\begin{tabular}{lrrrrrrrrrrr}
+\toprule
+Detector & Bergen P & Bergen R & Bergen F1 & Indego P & Indego R & Indego F1 & Bluebikes P & Bluebikes R & Bluebikes F1 & Mean F1 & Mean Time (s) \\
+\midrule
+Pandera (Schema) & 1.000 & 0.057 & 0.108 & 1.000 & 0.760 & 0.864 & 1.000 & 0.108 & 0.195 & 0.389 & 0.437 \\
+Pandera (Full Rules) & 0.352 & 1.000 & 0.521 & 0.038 & 1.000 & 0.073 & 0.390 & 1.000 & 0.561 & 0.385 & 7.573 \\
+Great Expectations & 0.998 & 0.087 & 0.161 & 0.999 & 0.796 & 0.886 & 1.000 & 0.163 & 0.281 & 0.442 & 4.767 \\
+Sklearn IForest & 0.071 & 0.052 & 0.060 & 0.470 & 0.414 & 0.440 & 0.058 & 0.080 & 0.068 & 0.189 & 8.003 \\
+PyOD HBOS & 0.162 & 0.123 & 0.140 & 0.390 & 0.350 & 0.369 & 0.136 & 0.187 & 0.157 & 0.222 & 4.430 \\
+PyOD ECOD & 0.222 & 0.169 & 0.192 & 0.239 & 0.214 & 0.226 & 0.159 & 0.219 & 0.184 & 0.201 & 3.520 \\
+River HST (Stream) & 0.192 & 0.090 & 0.122 & 0.592 & 0.516 & 0.551 & 0.183 & 0.174 & 0.179 & 0.284 & 3.333 \\
+Internal: Domain Rules & 0.309 & 0.824 & 0.450 & 1.000 & 0.783 & 0.878 & 0.340 & 0.760 & 0.470 & 0.599 & 1.183 \\
+Internal: Schema & 1.000 & 0.057 & 0.108 & 1.000 & 0.760 & 0.864 & 1.000 & 0.108 & 0.196 & 0.389 & 1.183 \\
+Internal: Rolling Z & 0.160 & 0.085 & 0.111 & 0.124 & 0.050 & 0.071 & 0.159 & 0.112 & 0.131 & 0.104 & 1.183 \\
+Internal: Global IQR & 0.073 & 0.111 & 0.088 & 0.044 & 0.083 & 0.058 & 0.063 & 0.128 & 0.084 & 0.077 & 1.183 \\
+Internal: IForest & 0.069 & 0.053 & 0.060 & 0.332 & 0.305 & 0.318 & 0.058 & 0.079 & 0.067 & 0.148 & 1.183 \\
+\bottomrule
+\end{tabular}
+\end{table}

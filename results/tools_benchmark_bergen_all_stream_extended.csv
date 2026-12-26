@@ -1,0 +1,13 @@
+system,variant,tool,eval_rows,gt_error_rows_eval,runtime_sec,flagged,flag_rate_pct,tp,fp,fn,precision,recall,f1
+bergen,stream_extended,T1a_pandera_schema,504263,13254,0.28,755,0.1497,755,0,12499,1.0,0.057,0.1078
+bergen,stream_extended,T1b_pandera_full,504263,13254,0.98,37638,7.464,13250,24388,4,0.352,0.9997,0.5207
+bergen,stream_extended,T2_great_expectations,504263,13254,2.31,1160,0.23,1158,2,12096,0.9983,0.0874,0.1607
+bergen,stream_extended,T3_sklearn_iforest_ext,504263,13254,2.79,9711,1.9258,690,9021,12564,0.0711,0.0521,0.0601
+bergen,stream_extended,T4_pyod_hbos,504263,13254,3.77,10089,2.0007,1629,8460,11625,0.1615,0.1229,0.1396
+bergen,stream_extended,T5_pyod_ecod,504263,13254,1.42,10086,2.0001,2238,7848,11016,0.2219,0.1689,0.1918
+bergen,stream_extended,T6_river_hst_stream,100000,4271,3.21,2000,2.0,384,1616,3887,0.192,0.0899,0.1225
+bergen,stream_extended,INT_D1_domain_rules,504263,13254,0.66,35301,7.0005,10920,24381,2334,0.3093,0.8239,0.4498
+bergen,stream_extended,INT_D2_schema_expectation,504263,13254,0.66,755,0.1497,755,0,12499,1.0,0.057,0.1078
+bergen,stream_extended,INT_D3_rolling_zscore,504263,13254,0.66,7025,1.3931,1125,5900,12129,0.1601,0.0849,0.111
+bergen,stream_extended,INT_D4_global_iqr,504263,13254,0.66,20319,4.0294,1477,18842,11777,0.0727,0.1114,0.088
+bergen,stream_extended,INT_D5_isolation_forest,504263,13254,0.66,10076,1.9982,699,9377,12555,0.0694,0.0527,0.0599

@@ -1,0 +1,15 @@
+system,variant,tool,error_type,gt_count,detected,recall
+bergen,profile_1x,T1a_pandera_schema,fd_station_name,9533,0,0.0
+bergen,profile_1x,T1a_pandera_schema,impossible_speed_45kmh,541,0,0.0
+bergen,profile_1x,T1b_pandera_full,fd_station_name,9533,9533,1.0
+bergen,profile_1x,T1b_pandera_full,impossible_speed_45kmh,541,541,1.0
+bergen,profile_1x,T2_great_expectations,fd_station_name,9533,0,0.0
+bergen,profile_1x,T2_great_expectations,impossible_speed_45kmh,541,0,0.0
+bergen,profile_1x,T3_sklearn_iforest_ext,fd_station_name,9533,219,0.023
+bergen,profile_1x,T3_sklearn_iforest_ext,impossible_speed_45kmh,541,10,0.0185
+bergen,profile_1x,T4_pyod_hbos,fd_station_name,9533,189,0.0198
+bergen,profile_1x,T4_pyod_hbos,impossible_speed_45kmh,541,62,0.1146
+bergen,profile_1x,T5_pyod_ecod,fd_station_name,9533,261,0.0274
+bergen,profile_1x,T5_pyod_ecod,impossible_speed_45kmh,541,517,0.9556
+bergen,profile_1x,T6_river_hst_stream,fd_station_name,1858,28,0.0151
+bergen,profile_1x,T6_river_hst_stream,impossible_speed_45kmh,45,3,0.0667

@@ -1,0 +1,8 @@
+system,variant,tool,eval_rows,gt_error_rows_eval,runtime_sec,flagged,flag_rate_pct,tp,fp,fn,precision,recall,f1
+bergen,profile_1x,T1a_pandera_schema,504335,10064,0.53,0,0.0,0,0,10064,0.0,0.0,0.0
+bergen,profile_1x,T1b_pandera_full,504335,10064,1.39,34632,6.8669,10064,24568,0,0.2906,1.0,0.4503
+bergen,profile_1x,T2_great_expectations,504335,10064,3.9,2,0.0004,0,2,10064,0.0,0.0,0.0
+bergen,profile_1x,T3_sklearn_iforest_ext,504335,10064,6.18,10257,2.0338,229,10028,9835,0.0223,0.0228,0.0225
+bergen,profile_1x,T4_pyod_hbos,504335,10064,7.87,10088,2.0003,249,9839,9815,0.0247,0.0247,0.0247
+bergen,profile_1x,T5_pyod_ecod,504335,10064,3.53,10087,2.0001,768,9319,9296,0.0761,0.0763,0.0762
+bergen,profile_1x,T6_river_hst_stream,50000,1902,3.47,1000,2.0,31,969,1871,0.031,0.0163,0.0214

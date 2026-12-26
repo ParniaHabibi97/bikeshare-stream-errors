@@ -1,0 +1,13 @@
+system,variant,tool,eval_rows,gt_error_rows_eval,runtime_sec,flagged,flag_rate_pct,tp,fp,fn,precision,recall,f1
+bluebikes,stream_extended,T1a_pandera_schema,1667465,24271,0.39,2628,0.1576,2628,0,21643,1.0,0.1083,0.1954
+bluebikes,stream_extended,T1b_pandera_full,1667465,24271,2.63,62210,3.7308,24266,37944,5,0.3901,0.9998,0.5612
+bluebikes,stream_extended,T2_great_expectations,1667465,24271,4.56,3961,0.2375,3961,0,20310,1.0,0.1632,0.2806
+bluebikes,stream_extended,T3_sklearn_iforest_ext,1667465,24271,8.43,33232,1.993,1940,31292,22331,0.0584,0.0799,0.0675
+bluebikes,stream_extended,T4_pyod_hbos,1667465,24271,4.75,33364,2.0009,4534,28830,19737,0.1359,0.1868,0.1573
+bluebikes,stream_extended,T5_pyod_ecod,1667465,24271,3.57,33350,2.0,5314,28036,18957,0.1593,0.2189,0.1844
+bluebikes,stream_extended,T6_river_hst_stream,100000,2108,3.36,2001,2.001,367,1634,1741,0.1834,0.1741,0.1786
+bluebikes,stream_extended,INT_D1_domain_rules,1667465,24271,1.21,54226,3.252,18440,35786,5831,0.3401,0.7598,0.4698
+bluebikes,stream_extended,INT_D2_schema_expectation,1667465,24271,1.21,2629,0.1577,2629,0,21642,1.0,0.1083,0.1955
+bluebikes,stream_extended,INT_D3_rolling_zscore,1667465,24271,1.21,17073,1.0239,2717,14356,21554,0.1591,0.1119,0.1314
+bluebikes,stream_extended,INT_D4_global_iqr,1667465,24271,1.21,49650,2.9776,3113,46537,21158,0.0627,0.1283,0.0842
+bluebikes,stream_extended,INT_D5_isolation_forest,1667465,24271,1.21,33293,1.9966,1921,31372,22350,0.0577,0.0791,0.0667

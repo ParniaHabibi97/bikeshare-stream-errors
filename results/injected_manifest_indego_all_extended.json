@@ -1,0 +1,39 @@
+[
+  {
+    "variant": "stream_extended",
+    "rows": 2547077,
+    "total_error_rows": 56934,
+    "error_rate_pct": 2.2353,
+    "injected_counts": {
+      "impossible_speed_45kmh": 1273,
+      "missing_coords": 40756,
+      "neg_or_zero_duration": 759,
+      "out_of_bounds_coords": 509,
+      "disguised_epoch_ts": 1273,
+      "incorrect_ref_orphan_station": 2037,
+      "unit_mismatch_duration": 2037,
+      "stale_timestamp": 2037,
+      "duplicate_tuple": 1273,
+      "out_of_order_arrival": 5094,
+      "missing_tuple_window_rows": 834
+    },
+    "dropped_windows": [
+      {
+        "start": "2025-03-19T10:00:00",
+        "end": "2025-03-19T12:00:00",
+        "dropped_rows": 313
+      },
+      {
+        "start": "2025-04-07T11:00:00",
+        "end": "2025-04-07T13:00:00",
+        "dropped_rows": 98
+      },
+      {
+        "start": "2026-04-21T13:00:00",
+        "end": "2026-04-21T15:00:00",
+        "dropped_rows": 423
+      }
+    ],
+    "file": "data\\injected\\indego\\indego_all_stream_extended.parquet"
+  }
+]

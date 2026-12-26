@@ -1,0 +1,44 @@
+catalog_category,indicator,availability,total_across_systems,scope
+Missing Value / Missing Tuple,missing_coords,Real (trip logs),79235,"Cross-platform (bcycle, lyft: 6/8)"
+Missing Value / Missing Tuple,missing_station_id,Real (trip logs),9291578,Platform-wide (lyft: 5/5)
+Missing Value / Missing Tuple,outage_daytime_zero_hours,Real proxy (feed outage),141,"Cross-platform (lyft, norway: 7/8)"
+Missing Value / Missing Tuple,missing_days_count,Real proxy (feed outage),2,"Cross-platform (lyft, norway: 2/8)"
+Disguised Missing Value,disguised_zero_coords,Real (trip logs),3,City-specific (baywheels)
+Disguised Missing Value,disguised_missing_id,Real (trip logs),0,Absent (0 systems)
+Disguised Missing Value,disguised_missing_name_candidate,Real candidate (verify manually),32773,"Cross-platform (lyft, norway: 5/8)"
+Disguised Missing Value,disguised_virtual_3000,Real (trip logs),41447,City-specific (indego)
+Disguised Missing Value,disguised_epoch_ts,Real (trip logs),0,Absent (0 systems)
+Outdated Data,outdated_auto_timeout_25h,Real proxy (no last_reported),28010,"Cross-platform (bcycle, lyft: 6/8)"
+Outdated Data,outdated_dormant_stations_gap_ge_1mo,Real proxy (no last_reported),680,"Cross-platform (bcycle, lyft, norway: 8/8)"
+Duplicate Tuples,duplicate_ride_id_within_file,Real (trip logs),0,Absent (0 systems)
+Duplicate Tuples,duplicate_ride_id_conflicting_ids,Real (trip logs),0,Absent (0 systems)
+Duplicate Tuples,duplicate_tuple_strict,Real (trip logs),1,City-specific (oslo)
+Domain Constraint Violation,neg_duration,Real (trip logs),818,"Cross-platform (bcycle, lyft: 6/8)"
+Domain Constraint Violation,zero_duration,Real (trip logs),743,City-specific (indego)
+Domain Constraint Violation,out_of_bounds_coords,Real (trip logs),70,Partial platform (lyft: 4/5)
+Domain Constraint Violation,invalid_categorical_value,Real (trip logs),0,Absent (0 systems)
+Domain Constraint Violation,out_of_range_year,Real (trip logs),0,Absent (0 systems)
+Attribute Dependency Violation,ended_before_started,Real (trip logs),818,"Cross-platform (bcycle, lyft: 6/8)"
+Attribute Dependency Violation,impossible_speed_45kmh,Real (trip logs),40045,"Cross-platform (bcycle, lyft, norway: 7/8)"
+Attribute Dependency Violation,duration_mismatch,Real (trip logs),1990,City-specific (indego)
+Attribute Dependency Violation,round_trip_mismatch,Real (trip logs),2,City-specific (indego)
+Attribute Dependency Violation,classic_missing_station,Real (trip logs),31757,Platform-wide (lyft: 5/5)
+Incorrect Reference,incorrect_ref_orphan_stations,Real (reference proxy / JSON),777,"Cross-platform (bcycle, lyft, norway: 8/8)"
+Heterogeneous Formatting & Unit,float_like_station_ids,Real (schema/format),18346,City-specific (divvy)
+Heterogeneous Formatting & Unit,alpha_station_ids,Real (schema/format),57831781,Partial platform (lyft: 4/5)
+Heterogeneous Formatting & Unit,dst_like_neg_1h_rows,Real proxy (DST shift),44,Platform-wide (lyft: 5/5)
+Outlier & FD Violation,fd_station_name_stations,Real (trip logs),258,"Cross-platform (lyft, norway: 7/8)"
+Outlier & FD Violation,fd_station_coords_gt100m_stations,Real (trip logs),1171,"Cross-platform (bcycle, lyft, norway: 6/8)"
+Outlier & FD Violation,hourly_count_jump_hours,Real proxy (count jump),149,"Cross-platform (bcycle, lyft, norway: 8/8)"
+Outlier & FD Violation,very_short_under_60s,Real indicator,752962,"Cross-platform (bcycle, lyft, norway: 7/8)"
+Outlier & FD Violation,long_over_2h,Real indicator,212928,"Cross-platform (bcycle, lyft, norway: 8/8)"
+Outside Catalog (Stream),raw_out_of_order_rows,Real (raw arrival order),22849574,Platform-wide (lyft: 5/5)
+Outside Catalog (Stream),raw_backwards_gt_5min_rows,Real (raw arrival order),22540654,Platform-wide (lyft: 5/5)
+Outside Catalog (Stream),late_arrival_cross_file,Real (cross-file latency),6898,"Cross-platform (lyft, norway: 7/8)"
+Outside Catalog (Stream),future_period_cross_file,Real (cross-file period),0,Absent (0 systems)
+Outside Catalog (Platform Artifact),artifact_dockless_ebike_null_st,Real (benign artifact),9259821,Platform-wide (lyft: 5/5)
+Outside Catalog (Platform Artifact),artifact_min_trunc_zero_sec,Real (benign/ambiguous artifact),743,City-specific (indego)
+Outdated Data,last_reported_stale_while_active,N/A on trip logs (snapshot-only; simulated in stream_extended where applicable),,N/A (no station_status feed)
+Attribute Dependency Violation,bikes_plus_docks_gt_capacity,N/A on trip logs (snapshot-only; simulated in stream_extended where applicable),,N/A (no station_status feed)
+Attribute Dependency Violation,ebikes_gt_num_bikes_available,N/A on trip logs (snapshot-only; simulated in stream_extended where applicable),,N/A (no station_status feed)
+Heterogeneous Formatting & Unit,gbfs_version_or_s_vs_ms_epoch,N/A on trip logs (snapshot-only; simulated in stream_extended where applicable),,N/A (no station_status feed)

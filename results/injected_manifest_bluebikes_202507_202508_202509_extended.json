@@ -1,0 +1,39 @@
+[
+  {
+    "variant": "stream_extended",
+    "rows": 1667465,
+    "total_error_rows": 24271,
+    "error_rate_pct": 1.4556,
+    "injected_counts": {
+      "impossible_speed_45kmh": 833,
+      "fd_station_name": 14026,
+      "missing_coords": 1130,
+      "neg_or_zero_duration": 333,
+      "out_of_bounds_coords": 333,
+      "disguised_epoch_ts": 833,
+      "incorrect_ref_orphan_station": 1333,
+      "stale_timestamp": 1334,
+      "duplicate_tuple": 833,
+      "out_of_order_arrival": 3335,
+      "missing_tuple_window_rows": 7932
+    },
+    "dropped_windows": [
+      {
+        "start": "2025-07-04T15:00:00",
+        "end": "2025-07-04T17:00:00",
+        "dropped_rows": 2132
+      },
+      {
+        "start": "2025-07-18T15:00:00",
+        "end": "2025-07-18T17:00:00",
+        "dropped_rows": 3100
+      },
+      {
+        "start": "2025-08-23T15:00:00",
+        "end": "2025-08-23T17:00:00",
+        "dropped_rows": 2700
+      }
+    ],
+    "file": "data\\injected\\bluebikes\\bluebikes_202507_202508_202509_stream_extended.parquet"
+  }
+]

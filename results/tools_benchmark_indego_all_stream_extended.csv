@@ -1,0 +1,13 @@
+system,variant,tool,eval_rows,gt_error_rows_eval,runtime_sec,flagged,flag_rate_pct,tp,fp,fn,precision,recall,f1
+indego,stream_extended,T1a_pandera_schema,2547077,56934,0.64,43263,1.6985,43263,0,13671,1.0,0.7599,0.8636
+indego,stream_extended,T1b_pandera_full,2547077,56934,19.11,1496205,58.742,56924,1439281,10,0.038,0.9998,0.0733
+indego,stream_extended,T2_great_expectations,2547077,56934,7.43,45329,1.7796,45298,31,11636,0.9993,0.7956,0.8859
+indego,stream_extended,T3_sklearn_iforest_ext,2547077,56934,12.79,50114,1.9675,23554,26560,33380,0.47,0.4137,0.4401
+indego,stream_extended,T4_pyod_hbos,2547077,56934,4.77,51148,2.0081,19934,31214,37000,0.3897,0.3501,0.3689
+indego,stream_extended,T5_pyod_ecod,2547077,56934,5.57,50942,2.0,12195,38747,44739,0.2394,0.2142,0.2261
+indego,stream_extended,T6_river_hst_stream,100000,2298,3.43,2003,2.003,1185,818,1113,0.5916,0.5157,0.551
+indego,stream_extended,INT_D1_domain_rules,2547077,56934,1.68,44562,1.7495,44562,0,12372,1.0,0.7827,0.8781
+indego,stream_extended,INT_D2_schema_expectation,2547077,56934,1.68,43289,1.6996,43289,0,13645,1.0,0.7603,0.8639
+indego,stream_extended,INT_D3_rolling_zscore,2547077,56934,1.68,22716,0.8918,2828,19888,54106,0.1245,0.0497,0.071
+indego,stream_extended,INT_D4_global_iqr,2547077,56934,1.68,106944,4.1987,4712,102232,52222,0.0441,0.0828,0.0575
+indego,stream_extended,INT_D5_isolation_forest,2547077,56934,1.68,52349,2.0553,17386,34963,39548,0.3321,0.3054,0.3182

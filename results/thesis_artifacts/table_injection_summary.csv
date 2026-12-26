@@ -1,0 +1,4 @@
+System,Rows,GT Error Rows,Error Rate (%),Error Types,Outage Windows,Dropped Outage Rows
+Bergen (Norway),504263,13254,2.628,12,3,324
+Indego (Bcycle),2547077,56934,2.235,10,3,834
+Bluebikes (Lyft),1667465,24271,1.456,11,3,7932

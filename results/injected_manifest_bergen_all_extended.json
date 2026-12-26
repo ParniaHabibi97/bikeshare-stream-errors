@@ -1,0 +1,40 @@
+[
+  {
+    "variant": "stream_extended",
+    "rows": 504263,
+    "total_error_rows": 13254,
+    "error_rate_pct": 2.6284,
+    "injected_counts": {
+      "impossible_speed_45kmh": 540,
+      "fd_station_name": 9527,
+      "missing_coords": 302,
+      "neg_or_zero_duration": 101,
+      "out_of_bounds_coords": 101,
+      "disguised_epoch_ts": 252,
+      "incorrect_ref_orphan_station": 403,
+      "unit_mismatch_duration": 403,
+      "stale_timestamp": 404,
+      "duplicate_tuple": 252,
+      "out_of_order_arrival": 1009,
+      "missing_tuple_window_rows": 324
+    },
+    "dropped_windows": [
+      {
+        "start": "2025-03-06T13:00:00+00:00",
+        "end": "2025-03-06T15:00:00+00:00",
+        "dropped_rows": 80
+      },
+      {
+        "start": "2025-04-15T13:00:00+00:00",
+        "end": "2025-04-15T15:00:00+00:00",
+        "dropped_rows": 186
+      },
+      {
+        "start": "2026-01-12T15:00:00+00:00",
+        "end": "2026-01-12T17:00:00+00:00",
+        "dropped_rows": 58
+      }
+    ],
+    "file": "data\\injected\\bergen\\bergen_all_stream_extended.parquet"
+  }
+]
